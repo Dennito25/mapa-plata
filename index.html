@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d10">
+<title>Dónde y a qué hora rinde más</title>
+<style>
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html,body{margin:0;padding:0}
+  body{
+    background:#0b0d10;
+    color:#eef2f6;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:18px;
+    line-height:1.45;
+    padding:22px 18px 34px;
+    max-width:520px;
+    margin:0 auto;
+  }
+  h1{
+    font-size:30px;
+    line-height:1.15;
+    margin:0 0 8px;
+    letter-spacing:-0.5px;
+  }
+  .sub{
+    color:#93a1af;
+    font-size:15px;
+    margin:0 0 26px;
+  }
+  .block{
+    background:#151a21;
+    border:1px solid #232c37;
+    border-radius:16px;
+    padding:20px 18px;
+    margin:0 0 16px;
+  }
+  .kicker{
+    color:#7fd7a9;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:1.2px;
+    text-transform:uppercase;
+    margin:0 0 12px;
+  }
+  .big{
+    font-size:34px;
+    font-weight:800;
+    letter-spacing:-0.6px;
+    line-height:1.1;
+    margin:0 0 8px;
+  }
+  .lead{
+    font-size:18px;
+    margin:0 0 14px;
+  }
+  .note{
+    color:#b7c3ce;
+    font-size:16px;
+    margin:14px 0 0;
+  }
+  .bars{margin:16px 0 0}
+  .bar{margin:0 0 12px}
+  .bar:last-child{margin-bottom:0}
+  .bar-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    font-size:15px;
+    margin:0 0 5px;
+  }
+  .bar-top b{font-size:16px}
+  .bar-top span{color:#93a1af}
+  .track{
+    background:#0b0d10;
+    border-radius:6px;
+    height:14px;
+    overflow:hidden;
+  }
+  .fill{
+    height:100%;
+    background:#3ddc97;
+    border-radius:6px;
+  }
+  .fill.dim{background:#2f6f57}
+  .row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 0;
+    border-bottom:1px solid #232c37;
+  }
+  .row:last-child{border-bottom:0;padding-bottom:0}
+  .row:first-of-type{padding-top:0}
+  .pos{
+    flex:0 0 30px;
+    height:30px;
+    border-radius:50%;
+    background:#232c37;
+    color:#eef2f6;
+    font-size:15px;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .pos.up{background:#1f4d3c;color:#8ef0bc}
+  .pos.down{background:#4d2126;color:#f5a3ab}
+  .name{flex:1 1 auto;font-weight:700;font-size:18px;line-height:1.2}
+  .name small{display:block;font-weight:400;color:#93a1af;font-size:14px;margin-top:2px}
+  .money{
+    flex:0 0 auto;
+    text-align:right;
+    font-weight:700;
+    font-size:17px;
+    font-variant-numeric:tabular-nums;
+  }
+  .money small{display:block;font-weight:400;color:#93a1af;font-size:13px}
+  .warn{
+    background:#1b1a12;
+    border-color:#3d3520;
+  }
+  .warn .kicker{color:#e8c777}
+  .warn p{margin:0;color:#d6cdb4;font-size:16px}
+  footer{
+    color:#6d7b89;
+    font-size:13px;
+    text-align:center;
+    margin:22px 0 0;
+    line-height:1.5;
+  }
+  @media (max-width:380px){
+    body{font-size:17px;padding:18px 14px 28px}
+    h1{font-size:26px}
+    .big{font-size:29px}
+    .name{font-size:17px}
+  }
+</style>
+</head>
+<body>
+
+<h1>Dónde y a qué hora rinde más</h1>
+<p class="sub">Mis carreras en Arica · 1 al 25 de diciembre · 189 viajes</p>
+
+<div class="block">
+  <p class="kicker">1. Las mejores horas</p>
+  <p class="big">22:00 a 02:00</p>
+  <p class="lead">Ahí salen 72 de las 91 carreras de la noche.</p>
+  <p class="note">El precio por carrera casi no cambia: entre $1.883 y $2.007 en toda la noche. Lo que cambia es cuántos viajes salen.</p>
+
+  <div class="bars">
+    <div class="bar">
+      <div class="bar-top"><b>20:00 – 22:00</b><span>12 viajes · $2.007 c/u</span></div>
+      <div class="track"><div class="fill dim" style="width:32%"></div></div>
+    </div>
+    <div class="bar">
+      <div class="bar-top"><b>22:00 – 24:00</b><span>38 viajes · $1.883 c/u</span></div>
+      <div class="track"><div class="fill" style="width:100%"></div></div>
+    </div>
+    <div class="bar">
+      <div class="bar-top"><b>00:00 – 02:00</b><span>34 viajes · $1.964 c/u</span></div>
+      <div class="track"><div class="fill" style="width:89%"></div></div>
+    </div>
+    <div class="bar">
+      <div class="bar-top"><b>02:00 – 04:00</b><span>7 viajes · $1.948 c/u</span></div>
+      <div class="track"><div class="fill dim" style="width:18%"></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="block">
+  <p class="kicker">2. Los 3 sectores que más te suman</p>
+  <div class="row">
+    <div class="pos up">1</div>
+    <div class="name">Robinson Rojas<small>16 viajes</small></div>
+    <div class="money">$1.939<small>por viaje</small></div>
+  </div>
+  <div class="row">
+    <div class="pos up">2</div>
+    <div class="name">Cancha Rayada<small>16 viajes</small></div>
+    <div class="money">$1.816<small>por viaje</small></div>
+  </div>
+  <div class="row">
+    <div class="pos up">3</div>
+    <div class="name">Linderos<small>12 viajes</small></div>
+    <div class="money">$1.945<small>por viaje</small></div>
+  </div>
+  <p class="note">Son los que más viajes dan. El promedio por viaje es parecido en casi todos los sectores.</p>
+</div>
+
+<div class="block">
+  <p class="kicker">3. Los que menos te dejan</p>
+  <div class="row">
+    <div class="pos down">1</div>
+    <div class="name">Pedro Blanquier<small>3 viajes</small></div>
+    <div class="money">$1.707<small>por viaje</small></div>
+  </div>
+  <div class="row">
+    <div class="pos down">2</div>
+    <div class="name">Wenceslao Varga<small>3 viajes</small></div>
+    <div class="money">$1.716<small>por viaje</small></div>
+  </div>
+  <div class="row">
+    <div class="pos down">3</div>
+    <div class="name">Cancha Rayada<small>16 viajes</small></div>
+    <div class="money">$1.816<small>por viaje</small></div>
+  </div>
+  <p class="note">Cancha Rayada es el dato firme: sale mucho, pero paga lo más bajo por viaje. Los otros dos son solo 3 viajes.</p>
+</div>
+
+<div class="block warn">
+  <p class="kicker">Muestra chica</p>
+  <p>189 carreras en 25 días: unas 7 por noche. Los promedios de sectores con 1 a 3 viajes se mueven con un solo viaje largo, así que tómalos como pista, no como regla.</p>
+</div>
+
+<footer>
+  Promedios por carrera, sin totales. Montos netos de comisión.<br>
+  Datos: mis carreras del 1 al 25 de diciembre de 2026 · Arica
+</footer>
+
+</body>
+</html>
