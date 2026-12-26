@@ -122,6 +122,40 @@
     border-color:#3d3520;
   }
   .warn .kicker{color:#e8c777}
+  .shift{
+    padding:14px 0;
+    border-bottom:1px solid #232c37;
+  }
+  .shift:last-of-type{border-bottom:0;padding-bottom:0}
+  .shift:first-of-type{padding-top:0}
+  .shift-top{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  .hours{
+    font-size:25px;
+    font-weight:800;
+    letter-spacing:-0.5px;
+    font-variant-numeric:tabular-nums;
+  }
+  .badge{
+    background:#1f4d3c;
+    color:#8ef0bc;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:0.6px;
+    text-transform:uppercase;
+    padding:4px 9px;
+    border-radius:999px;
+    white-space:nowrap;
+  }
+  .why{
+    color:#b7c3ce;
+    font-size:16px;
+    margin:7px 0 0;
+  }
   .warn p{margin:0;color:#d6cdb4;font-size:16px}
   footer{
     color:#6d7b89;
@@ -170,7 +204,35 @@
 </div>
 
 <div class="block">
-  <p class="kicker">2. Los 3 sectores que más te suman</p>
+  <p class="kicker">2. Turnos que te convienen</p>
+
+  <div class="shift">
+    <div class="shift-top">
+      <span class="hours">16:00 → 21:00</span>
+      <span class="badge">Mejor promedio</span>
+    </div>
+    <p class="why">4,7 viajes por día en los 11 días medidos · $2.062 por viaje, el promedio más alto.</p>
+  </div>
+
+  <div class="shift">
+    <div class="shift-top">
+      <span class="hours">21:00 → 02:00</span>
+    </div>
+    <p class="why">4,4 viajes por noche · $1.984 por viaje. Es el turno con más días medidos: 18 noches.</p>
+  </div>
+
+  <div class="shift">
+    <div class="shift-top">
+      <span class="hours">08:00 → 14:00</span>
+    </div>
+    <p class="why">4,5 viajes por día, pero solo 8 días medidos y el promedio más bajo: $1.940.</p>
+  </div>
+
+  <p class="note">Si entras a las 20:00, sal a las 02:00: son 4,4 viajes por noche contra 3,8 si sales a la 01:00. Y no vale estirar hasta las 04:00: 7 viajes en 3 noches.</p>
+</div>
+
+<div class="block">
+  <p class="kicker">3. Los 3 sectores que más te suman</p>
   <div class="row">
     <div class="pos up">1</div>
     <div class="name">Robinson Rojas<small>16 viajes</small></div>
@@ -190,7 +252,7 @@
 </div>
 
 <div class="block">
-  <p class="kicker">3. Los que peor pagan por viaje</p>
+  <p class="kicker">4. Los que peor pagan por viaje</p>
   <div class="row">
     <div class="pos down">1</div>
     <div class="name">Pedro Blanquier<small>3 viajes</small></div>
